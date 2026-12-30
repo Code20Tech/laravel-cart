@@ -1,5 +1,5 @@
 {
-    "name": "code20/cart",
+    "name": "code20/laravel-cart",
     "description": "Headless api-first Payment-agnostic shopping cart for Laravel with session, cookie, and database drivers",
     "keywords": ["laravel", "api", "shopping", "cart"],
     "license": "MIT",
